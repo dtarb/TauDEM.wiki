@@ -1,3 +1,4 @@
+```html
             <div class="content">
                 <h3>Publications</h3>
                 <p>Tesfa, T. K., D. G. Tarboton, D. W. Watson, K. A. T. Schreuders, M. E. Baker and R. M. Wallace, (2011), &quot;Extraction of hydrological proximity measures from DEMs using parallel processing,&quot; Environmental Modelling &amp; Software, 26(12): 1696-1709, <a href="http://dx.doi.org/10.1016/j.envsoft.2011.07.018">http://dx.doi.org/10.1016/j.envsoft.2011.07.018</a>. [<a href="http://www.neng.usu.edu/cee/faculty/dtarb/Tesfa_EMS2011.pdf">PDF 2.3 MB</a>]</p>
@@ -14,3 +15,4 @@
                 <p>Tarboton, D. G., R. L. Bras and I. Rodriguez-Iturbe, (1991), &quot;On the Extraction of Channel Networks from Digital Elevation Data,&quot; Hydrologic Processes, 5(1): 81-100. [<a href="http://www.neng.usu.edu/cee/faculty/dtarb/hp91.pdf" target="_top">PDF (1 MB)</a>] </p>
 <p>Tarboton, D. G., (1989), "The analysis of river basins and channel networks using digital terrain data," Sc.D. Thesis, M.I.T., Cambridge, MA, (Also available as Tarboton D. G., R. L. Bras and I. Rodriguez-Iturbe, (Same title), Technical report no 326, Ralph M. Parsons Laboratory for Water resources and Hydrodynamics, Department of Civil Engineering, M.I.T., September 1989).</p>
 </div>
+```
