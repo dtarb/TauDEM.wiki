@@ -1,4 +1,3 @@
-# Documentation
 ## Quick Start
 
  * Guide to using the TauDEM ArcGIS Toolbox
@@ -19,7 +18,7 @@
 -  Grid Definitions and Naming Conventions
 
 ### Basic Grid Analysis tools
--  D-Infinity Contributing Area
+-  [D-Infinity Contributing Area](D-Infinity-Contributing-Area)
 -  D-Infinity Flow Direction
 -  D8 Contributing Area
 -  D8 Flow Direction
