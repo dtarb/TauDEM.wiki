@@ -1,5 +1,7 @@
 1. Change version number in TauDEM.rc file
 2. Change version number in  commonlib.h
+2. Change version number in setup.iss
 3. Rebuild code both 32 and 64 bit.  (Do unit tests if necessary).  For 32 bit use dgtw732dev.bluezone.usu.edu.
 4. Copy executable files into \WindowsInstaller\TauDEM_Exe\win_64 and \win_32
 5. Copy (or check) pyfiles to WindowsInstaller\TauDEMArcGIS
+5. Open setup.iss.  Run
