@@ -16,4 +16,5 @@
   * updates.html
   * downloads2.html
   * versions.html
+  * other files to document the changes made
 9. Update test suite and test suite reference results data at http://hydrology.usu.edu/taudem/taudemdata/
