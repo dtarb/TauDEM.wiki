@@ -5,3 +5,8 @@
 4. Copy executable files into \WindowsInstaller\TauDEM_Exe\win_64 and \win_32
 5. Copy (or check) pyfiles to WindowsInstaller\TauDEMArcGIS
 5. Open setup.iss.  Run
+6. Rename TauDEM_setup.exe to new release name
+6. Create new release 
+7. Add following files to release
+  * Windows setup file
+  * 
