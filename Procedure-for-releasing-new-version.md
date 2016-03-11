@@ -12,3 +12,6 @@
   * pyfiles folder zipped
   * 32 bit executables folder zipped
   * 64 bit executables folder zipped
+8. Update website
+  * updates.html
+  * downloads2.html
