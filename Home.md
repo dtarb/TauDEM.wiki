@@ -13,6 +13,7 @@ TauDEM provides the following capability:
  *   Objective methods for determination of the channel network delineation threshold based on stream drops
  *   Delineation of watersheds and subwatersheds draining to each stream segment and association between watershed and segment attributes for setting up hydrologic models
  *   Specialized functions for terrain analysis, including:
+
   *      Calculates the slope/area ratio that is the basis for the topographic wetness index
   *      Calculates both the distance up to ridges and down to streams in horizontal, vertical, along slope and direct variants
   *      Maps locations upslope where activities have an effect on a downslope location
