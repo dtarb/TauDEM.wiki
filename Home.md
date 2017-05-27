@@ -4,7 +4,7 @@ TauDEM (Terrain Analysis Using Digital Elevation Models) is a suite of Digital E
 
 Website with latest release and detailed documentation: [http://hydrology.usu.edu/taudem](http://hydrology.usu.edu/taudem).
 
-[Answers to questions about TauDEM in the issue tracker](https://github.com/dtarb/TauDEM/issues?utf8=%E2%9C%93&q=label%3AAnswer+)"
+[Answers to questions about TauDEM in the issue tracker](https://github.com/dtarb/TauDEM/issues?utf8=%E2%9C%93&q=label%3AAnswer+)
 
 https://github.com/dtarb/TauDEM/issues?q=label:Answer
 
