@@ -10,21 +10,22 @@ TauDEM provides the following capability:
 <ul>
 <li>Development of hydrologically correct (pit removed) DEMs using the flooding approach
 <li>Calculates flow paths (directions) and slopes
+<li>Calculates contributing area using single and multiple flow direction methods
+<li>Multiple methods for the delineation of stream networks including topographic form-based methods sensitive to spatially variable drainage density
+<li>Objective methods for determination of the channel network delineation threshold based on stream drops
+<li>Delineation of watersheds and subwatersheds draining to each stream segment and association between watershed and segment attributes for setting up hydrologic models
+<li>Specialized functions for terrain analysis, including:
+<ul>
+<li>Calculates the slope/area ratio that is the basis for the topographic wetness index
+<li>Calculates both the distance up to ridges and down to streams in horizontal, vertical, along slope and direct variants
+<li>Maps locations upslope where activities have an effect on a downslope location
+<li>Evaluates upslope contribution subject to decay or attenuation
+<li>Calculates accumulation where the uptake is subject to concentration limitations
+<li>Calculates accumulation where the uptake is subject to transport limitations
+<li>Evaluates reverse accumulation
+<li>Evaluates potential avalanche runout areas
 </ul>
- *   Calculates contributing area using single and multiple flow direction methods
- *   Multiple methods for the delineation of stream networks including topographic form-based methods sensitive to spatially variable drainage density
- *   Objective methods for determination of the channel network delineation threshold based on stream drops
- *   Delineation of watersheds and subwatersheds draining to each stream segment and association between watershed and segment attributes for setting up hydrologic models
- *   Specialized functions for terrain analysis, including:
-
-  *      Calculates the slope/area ratio that is the basis for the topographic wetness index
-  *      Calculates both the distance up to ridges and down to streams in horizontal, vertical, along slope and direct variants
-  *      Maps locations upslope where activities have an effect on a downslope location
-  *      Evaluates upslope contribution subject to decay or attenuation
-  *      Calculates accumulation where the uptake is subject to concentration limitations
-  *      Calculates accumulation where the uptake is subject to transport limitations
-  *      Evaluates reverse accumulation
-  *      Evaluates potential avalanche runout areas
+</ul>   
 
 ## Features
 
