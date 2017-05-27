@@ -4,10 +4,13 @@ TauDEM (Terrain Analysis Using Digital Elevation Models) is a suite of Digital E
 
 Website with latest release and detailed documentation: [http://hydrology.usu.edu/taudem](http://hydrology.usu.edu/taudem).
 
-TauDEM provides the following capability:
+https://github.com/dtarb/TauDEM/issues?q=label:Answer
 
- *   Development of hydrologically correct (pit removed) DEMs using the flooding approach
- *   Calculates flow paths (directions) and slopes
+TauDEM provides the following capability:
+<ul>
+<li>Development of hydrologically correct (pit removed) DEMs using the flooding approach
+<li>Calculates flow paths (directions) and slopes
+</ul>
  *   Calculates contributing area using single and multiple flow direction methods
  *   Multiple methods for the delineation of stream networks including topographic form-based methods sensitive to spatially variable drainage density
  *   Objective methods for determination of the channel network delineation threshold based on stream drops
